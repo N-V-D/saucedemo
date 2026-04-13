@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo Smoke Test Suite" verbose="2" thread-count="2" parallel="methods">
+
+    <!-- Test Listeners for logging and reporting -->
+    <listeners>
+        <listener class-name="com.saucedemo.listeners.TestListener"/>
+        <listener class-name="com.saucedemo.listeners.ExtentReportListener"/>
+    </listeners>
+
+    <!-- Smoke Tests Only - Quick verification of core functionality -->
+    <test name="Smoke - Login Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Smoke - Inventory Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.InventoryTest"/>
+        </classes>
+    </test>
+
+    <test name="Smoke - Product Detail Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.ProductDetailTest"/>
+        </classes>
+    </test>
+
+    <test name="Smoke - Cart Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.CartTest"/>
+        </classes>
+    </test>
+
+    <test name="Smoke - Checkout Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+    <test name="Smoke - End-to-End Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.EndToEndTest"/>
+        </classes>
+    </test>
+
+    <test name="Smoke - UI Validation Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.UIValidationTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo Regression Test Suite" verbose="2" thread-count="3" parallel="methods">
+
+    <!-- Test Listeners for logging and reporting -->
+    <listeners>
+        <listener class-name="com.saucedemo.listeners.TestListener"/>
+        <listener class-name="com.saucedemo.listeners.ExtentReportListener"/>
+    </listeners>
+
+    <!-- Regression Tests - Comprehensive testing of all functionality -->
+    <test name="Regression - Login Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression - Inventory Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.InventoryTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression - Product Detail Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.ProductDetailTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression - Cart Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.CartTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression - Checkout Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression - End-to-End Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.EndToEndTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression - Negative Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.NegativeTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression - Boundary Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.BoundaryTest"/>
+        </classes>
+    </test>
+
+    <test name="Regression - UI Validation Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.UIValidationTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SauceDemo Full Automation Suite" verbose="2" thread-count="3" parallel="methods">
+
+    <!-- Test Listeners for logging and reporting -->
+    <listeners>
+        <listener class-name="com.saucedemo.listeners.TestListener"/>
+        <listener class-name="com.saucedemo.listeners.ExtentReportListener"/>
+    </listeners>
+
+    <!-- Test Groups Definition -->
+    <test name="SauceDemo Login Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo Inventory Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.InventoryTest"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo Product Detail Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.ProductDetailTest"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo Cart Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.CartTest"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo Checkout Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.CheckoutTest"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo End-to-End Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="e2e"/>
+                <include name="smoke"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.EndToEndTest"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo Negative Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.NegativeTest"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo Boundary Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.BoundaryTest"/>
+        </classes>
+    </test>
+
+    <test name="SauceDemo UI Validation Tests" enabled="true">
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="com.saucedemo.tests.UIValidationTest"/>
+        </classes>
+    </test>
+
+</suite>
